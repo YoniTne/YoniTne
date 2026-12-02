@@ -16,10 +16,10 @@ Hi, I'm **Yoni Taine**, a <!--age-->21<!--/age-->-year-old computer science stud
 ### :zap: Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#7](https://github.com/YoniTne/advent-calendar/pull/7) in [YoniTne/advent-calendar](https://github.com/YoniTne/advent-calendar)
-2. 🗣 Commented on [#7](https://github.com/YoniTne/advent-calendar/pull/7#issuecomment-7290544754) in [YoniTne/advent-calendar](https://github.com/YoniTne/advent-calendar)
-3. 💪 Opened PR [#7](https://github.com/YoniTne/advent-calendar/pull/7) in [YoniTne/advent-calendar](https://github.com/YoniTne/advent-calendar)
-4. 🎉 Merged PR [#6](https://github.com/YoniTne/advent-calendar/pull/6) in [YoniTne/advent-calendar](https://github.com/YoniTne/advent-calendar)
+1. 🎉 Merged PR [#8](https://github.com/YoniTne/advent-calendar/pull/8) in [YoniTne/advent-calendar](https://github.com/YoniTne/advent-calendar)
+2. 💪 Opened PR [#8](https://github.com/YoniTne/advent-calendar/pull/8) in [YoniTne/advent-calendar](https://github.com/YoniTne/advent-calendar)
+3. 🎉 Merged PR [#7](https://github.com/YoniTne/advent-calendar/pull/7) in [YoniTne/advent-calendar](https://github.com/YoniTne/advent-calendar)
+4. 🗣 Commented on [#7](https://github.com/YoniTne/advent-calendar/pull/7#issuecomment-7290544754) in [YoniTne/advent-calendar](https://github.com/YoniTne/advent-calendar)
 <!--END_SECTION:activity-->
 
 ---
