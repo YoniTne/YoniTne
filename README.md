@@ -16,10 +16,10 @@ Hi, I'm **Yoni Taine**, a <!--age-->21<!--/age-->-year-old computer science stud
 ### :zap: Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#8](https://github.com/YoniTne/advent-calendar/pull/8) in [YoniTne/advent-calendar](https://github.com/YoniTne/advent-calendar)
-2. 💪 Opened PR [#8](https://github.com/YoniTne/advent-calendar/pull/8) in [YoniTne/advent-calendar](https://github.com/YoniTne/advent-calendar)
-3. 🎉 Merged PR [#7](https://github.com/YoniTne/advent-calendar/pull/7) in [YoniTne/advent-calendar](https://github.com/YoniTne/advent-calendar)
-4. 🗣 Commented on [#7](https://github.com/YoniTne/advent-calendar/pull/7#issuecomment-7290544754) in [YoniTne/advent-calendar](https://github.com/YoniTne/advent-calendar)
+1. 🎉 Merged PR [#2](https://github.com/YoniTne/Plume/pull/2) in [YoniTne/Plume](https://github.com/YoniTne/Plume)
+2. 🎉 Merged PR [#1](https://github.com/YoniTne/Plume/pull/1) in [YoniTne/Plume](https://github.com/YoniTne/Plume)
+3. ℹ️ Assigned PR [#2](https://github.com/YoniTne/Plume/pull/2) in [YoniTne/Plume](https://github.com/YoniTne/Plume)
+4. ℹ️ Assigned PR [#1](https://github.com/YoniTne/Plume/pull/1) in [YoniTne/Plume](https://github.com/YoniTne/Plume)
 <!--END_SECTION:activity-->
 
 ---
